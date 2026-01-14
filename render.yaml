@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: sirnet-panel
+    env: docker
+    plan: free
+    healthCheckPath: /api/auth.php?action=verify&token=test
+    envVars:
+      - key: DB_HOST
+        sync: false
+      - key: DB_NAME
+        sync: false
+      - key: DB_USER
+        sync: false
+      - key: DB_PASS
+        sync: false
+      - key: SITE_URL
+        sync: false

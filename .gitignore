@@ -1,0 +1,19 @@
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local config
+config/database_local.php
+config/database_aeonfree.php
+config/database_infinityfree.php
+
+# Pruebas Panel (es otro proyecto)
+Pruebas Panel/
+Pruebas
+
+# Logs
+*.log
